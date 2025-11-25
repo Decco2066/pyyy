@@ -1,0 +1,8 @@
+libro 
+Titulo: Cronica de una muerte anunciada
+Autor: Arroz
+
+libro 
+Titulo: Fundación
+Autor: Isaac Asimov
+
